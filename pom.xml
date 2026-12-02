@@ -9,7 +9,7 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <modelVersion>4.0.0</modelVersion>
 <groupId>com.qv.denoiser</groupId>
 <artifactId>QvDenoiser</artifactId>
-<version>1.0.0</version>
+<version>1.0.1</version>
 <packaging>aar</packaging>
 <build>
   <plugins>
